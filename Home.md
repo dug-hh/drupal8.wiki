@@ -9,7 +9,7 @@ Installieren einer kompakten Drupal-Umgebung auf dem lokalen Rechner (Mac) mit
 Server, Datenbank, 
 
 
-Vorraussetzungen:
+## Vorraussetzungen:
  Versionskontrolle (git), Installationsmanager (Composer)
  
 [- git installieren](https://git-scm.com/book/de/v1/Los-geht%E2%80%99s-Git-installieren)
