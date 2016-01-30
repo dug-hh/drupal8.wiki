@@ -5,6 +5,7 @@ Documentation about the drupal8 Installation during the Drupal 8 Sprint Day
 # Lokale Drupal Installation
 
 Installieren einer kompakten Drupal-Umgebung auf dem lokalen Rechner (Mac) mit
+
 Server, Datenbank, 
 
 
