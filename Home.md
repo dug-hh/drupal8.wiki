@@ -22,10 +22,10 @@ Vorraussetzungen:
 
 
 - Composer installieren mit
-`
-curl -sS https://getcomposer.org/installer | php
-mv {where composer ist downloaded to} /usr/local/bin/composer
-`
+
+`curl -sS https://getcomposer.org/installer | php
+mv {where composer ist downloaded to} /usr/local/bin/composer`
+
 
 - Clone Event-Manager von bit https://bitbucket.org/comm-press/
 <source lang="bash"> 
