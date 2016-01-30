@@ -1,7 +1,3 @@
-Welcome to the drupal8 wiki!
-
-Documentation about the drupal8 Installation during the Drupal 8 Sprint Day
-
 # Lokale Drupal Installation
 
 Installieren einer kompakten Drupal-Umgebung auf dem lokalen Rechner (Mac) mit
@@ -9,7 +5,7 @@ Installieren einer kompakten Drupal-Umgebung auf dem lokalen Rechner (Mac) mit
 Server, Datenbank, 
 
 
-## Vorraussetzungen:
+## Voraussetzungen:
  Versionskontrolle (git), Installationsmanager (Composer)
  
 [- git installieren](https://git-scm.com/book/de/v1/Los-geht%E2%80%99s-Git-installieren)
