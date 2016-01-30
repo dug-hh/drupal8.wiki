@@ -3,8 +3,6 @@ Welcome to the drupal8 wiki!
 Documentation about the drupal8 Installation during the Drupal 8 Sprint Day
 
 
-     =========
-
 # Lokale Drupal Installation
 
 
@@ -28,9 +26,9 @@ mv {where composer ist downloaded to} /usr/local/bin/composer`
 
 
 - Clone Event-Manager von bit https://bitbucket.org/comm-press/
-<source lang="bash"> 
-git clone https://bitbucket.org/comm-press/environment-manager-cli.git
-</source>
+
+`git clone https://bitbucket.org/comm-press/environment-manager-cli.git`
 
 - Composer Update
-composer update
+
+`composer update`
